@@ -1,5 +1,7 @@
 # Human–Robot Bottle Handoff with MakerMods Arms and Dream Labs
 
+![maker-arm-bottle-handoff marketing illustration](docs/marketing/project-cover.jpg)
+
 At the hackathon, I worked with two MakerMods Maker Arms, three cameras and Dream Labs to explore a bottle handoff between a person and a robot. We built up from picking up and placing a bottle to taking it from a hand and returning it to an open hand.
 
 ## Video
