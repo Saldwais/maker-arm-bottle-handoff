@@ -45,3 +45,24 @@ We also connected and troubleshot the arm CAN adapters and cameras, restarted th
 ## Team project
 
 This was a hackathon collaboration. Team repository: https://github.com/zzfadi/geotech-robotics-hackathon
+
+## Record and summarize future trials
+
+Copy [trials-template.csv](trials-template.csv) and add one row per trial. This records the prompt and observations that were not consistently saved during the original experiment. Historical trial counts have not been reconstructed.
+
+- `trial_id`: unique identifier.
+- `task`: `pickup-place`, `robot-to-person`, `person-to-robot`, or `two-hand-transfer`.
+- `outcome`: `success`, `failure`, or `stopped`.
+- `unexpected_other_arm_motion` and `returned_home`: `yes`, `no`, or `unknown`.
+- `prompt` and `notes`: the prompt used and any observations. Leave the prompt blank if it was not recorded.
+
+```sh
+python3 trials.py my-trials.csv --output trial-summary.json
+python3 -m unittest discover -s tests -v
+```
+
+The standard-library script summarizes outcomes by task. Stopped trials count in the total, and unknown observations remain unknown. It analyzes recorded data only and does not control the robot. Tests use synthetic records.
+
+## Latest verification
+
+On December 30, 2026, `python3 -m unittest discover -s tests -v`: **4/4 tests passed**. See [verification results](validation/2026-12-30-development.md). Trial-analysis tests use synthetic records. No physical robot trial was performed, and historical trial data were not reconstructed.
